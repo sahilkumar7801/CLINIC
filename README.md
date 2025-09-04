@@ -1,1 +1,1 @@
-# CLINIC
+# Clinic_Management System
